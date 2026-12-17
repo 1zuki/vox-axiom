@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voxaxiom"
+version = "0.1.0"
+description = "Structure-aware speech for mathematics, science, and engineering"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["gradium"]
+
+[project.scripts]
+voxaxiom = "voxaxiom.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local project planning files
+/IDEA.md
+/ROADMAP.md
+
+# Local generated artifacts
+artifacts/
+.env
