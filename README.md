@@ -36,6 +36,8 @@ The [cross-domain context listening sheet](docs/context-pilot-2026-12-11.md) add
 
 The submission artifact is [voxaxiom-paper-reader.ipynb](output/jupyter-notebook/voxaxiom-paper-reader.ipynb). It accepts PDF, TXT, or Markdown input, extracts explicit symbol definitions, shows an inspectable transcript, flags undefined equations, and generates selected audio with live Gradium calls. See the [contest notebook checklist](docs/contest-notebook-checklist.md) before copying the cells into TensorTonic.
 
+The notebook was executed locally on 18 December 2026. A live Gradium request produced a valid mono, 48 kHz PCM WAV, and all 14 repository tests passed. Local execution does not verify the hosted TensorTonic run, feedback form, saved version, or final submission.
+
 ## Development
 
 Run the local tests with the standard library:

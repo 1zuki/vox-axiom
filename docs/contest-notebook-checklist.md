@@ -2,6 +2,17 @@
 
 Checked against the live [Gradium × TensorTonic Voice Challenge page](https://www.tensortonic.com/contests/gradium-voice-challenge) on 18 December 2026.
 
+## Local validation
+
+Completed locally on 18 December 2026:
+
+- The notebook executed from top to bottom in the project `.venv`.
+- A live Gradium synthesis request succeeded and produced a mono, 48 kHz PCM WAV file.
+- The local request ID was `voj6D9Kt5Us`.
+- The repository test suite passed: 14 tests passed.
+
+This confirms local notebook behavior. It does not confirm the hosted TensorTonic notebook, the required feedback form, or final contest submission.
+
 The contest requires the judged product to be built inside the TensorTonic notebook. Speech produced by the project must come from live Gradium calls. The notebook may use uploaded audio as input, but it has no live microphone. Audio files may need to be regenerated after a session reload, so the notebook keeps the synthesis cell runnable.
 
 VoxAxiom's submission path is:
